@@ -109,6 +109,14 @@ const programData = {
       location: "Veteran's Memorial Rink, Somerville",
       link: "https://secure.stinkysocks.net/nch",
     },
+    {
+      name: "Indie Hockey Early Risers' Club - Mixed Levels",
+      details: "Indie Hockey is an independent group of hockey players who rent ice and run their own scrimmages. All levels are welcome, but most players are Levels 2-4.",
+      schedule: "Fridays at 7:00 AM, October – April (50-minute scrimmages)",
+      cost: "$15 (subscribers); $25 (drop-in)",
+      location: "Veteran's Memorial Rink, Somerville",
+      contact: "Contact info: Organized through WhatsApp - contact us (submit a contact request form found on 'Our Community' page) and an Indie Hockey member will reach out to you",
+    },
   ],
 
   "Women's Leagues": [
