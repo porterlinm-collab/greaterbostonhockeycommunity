@@ -77,8 +77,8 @@ const programData = {
     {
       name: "Quincy Clams - Skills & Scrimmage  - all levels",
       details: "Open to all levels.",
-      schedule: "Every other Thursday through August at 6:40 PM , then every Thursday starting in September at 9:00 PM",
-      cost: "$20 drop-in fee",
+      schedule: "Thursdays at 9:00 PM",
+      cost: "$20 drop-in fee (cash or Venmo) - first night is free!",
       location: "Quincy Youth Arena",
       contact: "Contact info: Organized through WhatsApp - contact us (submit a contact request form found on 'Our Community' page) to be added to the group",
     },
