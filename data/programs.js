@@ -80,7 +80,7 @@ const programData = {
       schedule: "Thursdays at 9:00 PM",
       cost: "$20 drop-in fee (cash or Venmo) - first night is free!",
       location: "Quincy Youth Arena",
-      contact: "Contact info: Organized through WhatsApp - contact us (submit a contact request form found on 'Our Community' page) to be added to the group",
+      contact: "Contact info: Email Laura Lebo at <a href=\"mailto:llebo7@gmail.com\">llebo7@gmail.com</a> to be added to the WhatsApp group",
     },
   ],
 
